@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Convite de Aniversário</title>
+
+<style>
+body{
+    background: linear-gradient(45deg, #ff008c, #ff6ec7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.painel{
+    background-color: white;
+    width: 400px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    position: relative;
+}
+
+.painel h1{
+    color: #ff008c;
+}
+
+.gif{
+    width: 250px;
+    margin: 20px 0;
+    border-radius: 15px;
+}
+
+.info{
+    background-color: #ffe4f2;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+button{
+    height: 45px;
+    width: 90px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#sim{
+    background-color: #ffcc00;
+    color: white;
+    margin-right: 20px;
+}
+
+#nao{
+    background-color: red;
+    color: white;
+    position: absolute;
+}
+</style>
+</head>
+
+<body>
+
+<div class="painel">
+    <h1>🎉 Aniversário do Pedro 🎉</h1>
+
+    <img class="gif" 
+    src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExMmR6Y2VrOWtncmQ2Y2JjMDhkcHc3bHZ6bW5kcTJtbndrYml5bmgwYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/7pBgwLkmeGaTvNyJVT/giphy.gif">
+
+    <h2>Aceita ir no meu aniversário? 💖</h2>
+
+    <div class="info">
+        📅 Dia 09 <br>
+        ⏰ Às 22 horas <br>
+        📍 Local: Minha casa
+    </div>
+
+    <a href="https://youtu.be/wV1FrqwZyKw?si=mA9_7ZKd7-w1jXs5" target="_blank">
+        <button id="sim">Sim!</button>
+    </a>
+
+    <button onmouseover="fuja()" id="nao">Não!</button>
+</div>
+
+<script>
+function fuja(){
+    var botaoNao = document.getElementById("nao");
+
+    var largura = window.innerWidth - 100;
+    var altura = window.innerHeight - 100;
+
+    var x = Math.floor(Math.random() * largura);
+    var y = Math.floor(Math.random() * altura);
+
+    botaoNao.style.left = x + "px";
+    botaoNao.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
